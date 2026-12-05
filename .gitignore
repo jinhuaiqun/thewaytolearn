@@ -102,3 +102,12 @@ dist
 
 # TernJS port file
 .tern-port
+
+
+/public/
+/resources/_gen/
+/.hugo_build.lock
+/node_modules/
+.hugo_cache/
+.env
+*.bak

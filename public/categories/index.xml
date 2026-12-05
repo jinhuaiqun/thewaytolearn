@@ -1,30 +1,40 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Categories on Red Blowfish</title>
-    <link>/categories/</link>
-    <description>Recent content in Categories on Red Blowfish</description>
+    <title>Categories on 学习之道</title>
+    <link>https://thewaytolearn.org/categories/</link>
+    <description>Recent content in Categories on 学习之道</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>en</language>
-    <copyright>© 2026 Red Blowfish</copyright>
-    <lastBuildDate>Sun, 04 Sep 2022 00:00:00 +0000</lastBuildDate><atom:link href="/categories/index.xml" rel="self" type="application/rss+xml" />
+    <language>zh-cn</language>
+    <copyright>© 2026 学习之道</copyright>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://thewaytolearn.org/categories/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>Blog</title>
-      <link>/categories/blog/</link>
-      <pubDate>Sun, 04 Sep 2022 00:00:00 +0000</pubDate>
+      <title>学习方法</title>
+      <link>https://thewaytolearn.org/categories/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>/categories/blog/</guid>
+      <guid>https://thewaytolearn.org/categories/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/</guid>
       <description></description>
       
     </item>
     
     <item>
-      <title>Post</title>
-      <link>/categories/post/</link>
-      <pubDate>Sun, 04 Sep 2022 00:00:00 +0000</pubDate>
+      <title>阅读与思考</title>
+      <link>https://thewaytolearn.org/categories/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>/categories/post/</guid>
+      <guid>https://thewaytolearn.org/categories/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>学习原理</title>
+      <link>https://thewaytolearn.org/categories/%E5%AD%A6%E4%B9%A0%E5%8E%9F%E7%90%86/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://thewaytolearn.org/categories/%E5%AD%A6%E4%B9%A0%E5%8E%9F%E7%90%86/</guid>
       <description></description>
       
     </item>

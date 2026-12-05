@@ -11,32 +11,29 @@
 # ordered by weight from lowest to highest.
 
 [[main]]
-  name = "Posts"
-  pageRef = "posts"
+  name = "首页"
+  pageRef = "/"
   weight = 10
 
 [[main]]
-  name = "Tags"
-  pageRef = "tags"
+  name = "全部文章"
+  pageRef = "posts"
   weight = 20
 
 [[main]]
-  identifier = "web"
-  pre = "link"
-  url = "https://nunocoracao.github.io/blowfish/"
+  name = "专题"
+  pageRef = "categories"
+  weight = 30
+
+[[main]]
+  name = "标签"
+  pageRef = "tags"
   weight = 40
 
 [[main]]
-  identifier = "github"
-  pre = "github"
-  url = "https://github.com/nunocoracao/blowfish"
+  name = "关于"
+  pageRef = "about"
   weight = 50
-
-[[main]]
-  identifier = "twitter"
-  pre = "twitter"
-  url = "https://twitter.com/burufugu"
-  weight = 60
 
 
 # -- Footer Menu --
