@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://thewaytolearn.org/sitemap.xml

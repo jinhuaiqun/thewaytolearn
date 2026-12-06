@@ -104,10 +104,22 @@ dist
 .tern-port
 
 
+# Hugo generated files
 /public/
 /resources/_gen/
 /.hugo_build.lock
-/node_modules/
 .hugo_cache/
+
+# Node.js dependencies
+/node_modules/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment variables
 .env
+
+# Backup files
 *.bak
