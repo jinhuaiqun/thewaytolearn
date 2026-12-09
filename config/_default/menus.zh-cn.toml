@@ -21,7 +21,7 @@
   weight = 20
 
 [[main]]
-  name = "专题"
+  name = "分类"
   pageRef = "categories"
   weight = 30
 
