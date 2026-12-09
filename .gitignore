@@ -118,8 +118,6 @@ dist
 Thumbs.db
 Desktop.ini
 
-# Environment variables
-.env
 
 # Backup files
 *.bak

@@ -45,7 +45,7 @@ jobs:
         run: |
           hugo --minify \
             --destination ./public \
-            --baseURL https://jinhuaiqun.github.io/thewaytolearn/
+            --baseURL https://thewaytolearn.org/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
