@@ -26,8 +26,8 @@ mainSections = ["posts"]
   showScrollToTop = true
 
 [homepage]
-  layout = "background" # valid options: page, profile, hero, card, background, custom
-  homepageImage = "img/shanshui.jpg" # used in: hero, and card
+  layout = "hero" # valid options: page, profile, hero, card, background, custom
+  homepageImage = "img/book.jpg" # used in: hero, and card
   showRecent = true
   showRecentItems = 6
   showMoreLink = true
