@@ -1,4 +1,6 @@
 /* Homepage-only styles. Header, footer, search and appearance controls remain Blowfish defaults. */
+.learn-header-spacer { min-height: 70px; }
+.learn-header-inner { min-height: 70px; display: flex; align-items: center; }
 .learn-home { --lh-ink: #10223a; --lh-muted: #536071; --lh-panel: #f5f5f6; --lh-card: #fff; --lh-border: #e5e7eb; --lh-accent: #ffbf30; color: var(--lh-ink); }
 html.dark .learn-home { --lh-ink: #e8edf4; --lh-muted: #b2bcc9; --lh-panel: #202936; --lh-card: #1b2430; --lh-border: #35404c; }
 .learn-home .learn-hero { width: 100vw; margin-inline: calc(50% - 50vw); min-height: 335px; display: flex; align-items: center; background: linear-gradient(90deg, #ffffff40, transparent 65%), var(--learn-hero-image) center / cover; color: #10223a; }
