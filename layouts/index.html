@@ -1,0 +1,51 @@
+{{ define "main" }}
+<div class="learn-home">
+  <section class="learn-hero" style="--learn-hero-image: url('{{ "images/learning-home/hero.webp" | relURL }}')">
+    <div class="learn-hero-inner">
+      <p class="learn-eyebrow">{{ .Params.heroCaption | default "THE WAY TO LEARN" }}</p>
+      <h1>{{ .Title | default "学习之道" }}</h1>
+      <p class="learn-lead">{{ .Params.heroLead | default "探索学习的本质，建立真正有效的学习方法。" }}</p>
+    </div>
+  </section>
+
+  <section class="learn-section">
+    <div class="learn-heading">
+      <h2>最新文章</h2>
+      <a href="{{ "posts/" | relURL }}">查看全部文章 <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="learn-articles">
+      {{ $pages := where site.RegularPages "Section" "posts" }}
+      {{ range first 6 $pages.ByDate.Reverse }}
+        <a class="learn-article" href="{{ .RelPermalink }}">
+          {{ with .Resources.GetMatch "*feature*" }}
+            <img src="{{ .RelPermalink }}" alt="" loading="lazy" decoding="async">
+          {{ else }}
+            <img src="{{ "images/learning-home/article-1.webp" | relURL }}" alt="" loading="lazy" decoding="async">
+          {{ end }}
+          <div class="learn-article-body">
+            <h3>{{ .Title }}</h3>
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+          </div>
+        </a>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="learn-books">
+    <div class="learn-heading">
+      <h2>好书推荐</h2>
+      <a href="{{ "books/" | relURL }}">查看全部书籍 <span aria-hidden="true">→</span></a>
+    </div>
+    <p class="learn-intro">精选值得反复阅读的好书，帮助我们更好地思考、学习和成长。</p>
+    <div class="learn-book-grid">
+      {{ range first 4 hugo.Data.learning_books }}
+        <a class="learn-book" href="{{ "books/" | relURL }}#{{ .id }}">
+          <img src="{{ .image | relURL }}" alt="{{ .title }}（示意封面）" loading="lazy" decoding="async">
+          <h3>{{ .title }}</h3>
+          <p>{{ .description }}</p>
+        </a>
+      {{ end }}
+    </div>
+  </section>
+</div>
+{{ end }}

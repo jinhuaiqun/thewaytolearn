@@ -1,0 +1,16 @@
+- id: five-elements
+  title: 五维思考法
+  image: images/learning-home/book-1.webp
+  description: 提供一套清晰、实用的思考框架，帮助我们更深入地理解问题。
+- id: asking-questions
+  title: 学会提问
+  image: images/learning-home/book-2.webp
+  description: 培养批判性思维，学会判断一个观点是否真正可靠。
+- id: atomic-habits
+  title: 原子习惯
+  image: images/learning-home/book-3.webp
+  description: 通过微小而持续的改变，把好的行为变成习惯。
+- id: beginning-of-infinity
+  title: 无穷的开始
+  image: images/learning-home/book-4.webp
+  description: 用通俗的语言探讨科学、知识与人类进步的本质。
