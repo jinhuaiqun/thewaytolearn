@@ -6,6 +6,7 @@
 # https://nunocoracao.github.io/blowfish/docs/configuration/#theme-parameters
 
 colorScheme = "blowfish"
+logo = "img/learning-logo.svg"
 defaultAppearance = "light" # valid options: light or dark
 autoSwitchAppearance = false
 

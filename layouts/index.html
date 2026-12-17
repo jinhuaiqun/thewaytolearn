@@ -18,9 +18,9 @@
       {{ range first 6 $pages.ByDate.Reverse }}
         <a class="learn-article" href="{{ .RelPermalink }}">
           {{ with .Resources.GetMatch "*feature*" }}
-            <img src="{{ .RelPermalink }}" alt="" loading="lazy" decoding="async">
+            <img class="nozoom" src="{{ .RelPermalink }}" alt="" loading="lazy" decoding="async">
           {{ else }}
-            <img src="{{ "images/learning-home/article-1.webp" | relURL }}" alt="" loading="lazy" decoding="async">
+            <img class="nozoom" src="{{ "images/learning-home/article-1.webp" | relURL }}" alt="" loading="lazy" decoding="async">
           {{ end }}
           <div class="learn-article-body">
             <h3>{{ .Title }}</h3>
@@ -40,7 +40,7 @@
     <div class="learn-book-grid">
       {{ range first 4 hugo.Data.learning_books }}
         <a class="learn-book" href="{{ "books/" | relURL }}#{{ .id }}">
-          <img src="{{ .image | relURL }}" alt="{{ .title }}（示意封面）" loading="lazy" decoding="async">
+          <img class="nozoom" src="{{ .image | relURL }}" alt="{{ .title }}（示意封面）" loading="lazy" decoding="async">
           <h3>{{ .title }}</h3>
           <p>{{ .description }}</p>
         </a>
