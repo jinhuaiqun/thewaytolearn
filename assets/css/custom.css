@@ -10,7 +10,7 @@ html.dark .learn-home { --lh-ink: #e8edf4; --lh-muted: #b2bcc9; --lh-panel: #202
 .learn-hero-inner { width: min(100%, 1056px); margin: auto; padding: 48px 24px 60px; }
 .learn-eyebrow { font-size: 18px; font-weight: 700; letter-spacing: .07em; margin: 0 0 12px; }
 .learn-eyebrow::after { content: ""; display: block; width: 49px; height: 5px; border-radius: 3px; background: var(--lh-accent); margin-top: 12px; }
-.learn-hero h1 { font-size: clamp(44px, 7vw, 72px); line-height: 1.15; margin: 18px 0 14px; font-weight: 800; letter-spacing: .06em; }
+.learn-hero h1 { font-size: clamp(44px, 7vw, 72px); line-height: 1.2; margin: 20px 0 16px; font-weight: 600; letter-spacing: .08em; }
 .learn-lead { font-size: clamp(17px, 2.3vw, 23px); margin: 0; }
 .learn-section { padding: 40px 0 12px; }
 .learn-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 25px; }
@@ -18,6 +18,8 @@ html.dark .learn-home { --lh-ink: #e8edf4; --lh-muted: #b2bcc9; --lh-panel: #202
 .learn-heading h2::before { content: ""; display: block; background: var(--lh-accent); width: 7px; height: 32px; border-radius: 4px; }
 .learn-heading a { font-size: 16px; white-space: nowrap; }
 .learn-heading a:hover, .learn-book:hover h3, .learn-article:hover h3 { text-decoration: underline; }
+.learn-article:hover h3, .learn-book:hover h3 { text-decoration-color: rgb(var(--color-primary-500)); text-underline-offset: 2px; }
+.learn-article:focus-visible, .learn-book:focus-visible { outline: 3px solid rgb(var(--color-primary-500)); outline-offset: 3px; border-radius: 10px; }
 .learn-articles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
 .learn-article { display: block; overflow: hidden; border-radius: 10px; background: var(--lh-card); box-shadow: 0 4px 12px #00000013; border: 1px solid var(--lh-border); }
 .learn-article img { width: 100%; aspect-ratio: 2.4; object-fit: cover; display: block; }
